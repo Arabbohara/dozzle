@@ -315,6 +315,9 @@ func createRouter(h *handler) *chi.Mux {
 				r.Get("/hosts/{host}/containers/{id}/volumes/{volume}", h.inspectVolume)
 				r.Get("/containers/logs/stream", h.streamContainerLogs) // ?container=<host>/<id>, repeated
 				r.Post("/containers/logs", h.containerLogs)             // form body: container=<host>/<id>, repeated; text, format=jsonl, or format=zip
+				// VegeCoop System Portal: read-only lookups by container name (portal.go)
+				r.Get("/portal/container", h.portalContainer)
+				r.Get("/portal/logs", h.portalLogs)
 				r.Get("/labels/{labels}/logs/stream", h.streamLogsWithLabels)
 				r.Get("/groups/{group}/logs/stream", h.streamGroupedLogs)
 				r.Get("/host-groups/{group}/logs/stream", h.streamHostGroupLogs)

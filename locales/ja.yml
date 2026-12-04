@@ -28,7 +28,7 @@ toolbar:
   bulk-confirm-restart: "コンテナ 1 件を再起動しますか？ | コンテナ {count} 件を再起動しますか？"
   bulk-confirm-stop: "コンテナ 1 件を停止しますか？ | コンテナ {count} 件を停止しますか？"
   bulk-confirm-start: "コンテナ 1 件を開始しますか？ | コンテナ {count} 件を開始しますか？"
-  bulk-self-skipped: "Dozzle 自身のコンテナはスキップされます。"
+  bulk-self-skipped: "VegeCoop 自身のコンテナはスキップされます。"
   bulk-more: "ほか {count} 件"
   bulk-failed: "{names} は完了しませんでした"
   update: 更新
@@ -200,8 +200,8 @@ tooltip:
   volume-unreachable: このホストからは接続できません
   volume-full: "{destination} は {pct} 使用済みです"
   open-container-url: "{url} を開く"
-  agent-version: "Dozzle エージェント {version}"
-  agent-version-mismatch: "エージェント {version} と Dozzle {current} のバージョンが異なります。両方で同じバージョンを実行してください。"
+  agent-version: "VegeCoop エージェント {version}"
+  agent-version-mismatch: "エージェント {version} と VegeCoop {current} のバージョンが異なります。両方で同じバージョンを実行してください。"
 popup:
   group: グループ
   ports: ポート
@@ -215,7 +215,7 @@ hint:
   dismiss: 今後は表示しない
 link-hint:
   title: このコンテナをリンクする
-  description: dev.dozzle.url ラベルを追加すると、Dozzle はコンテナを専用の Web UI にリンクします。compose ファイルに次を追加して、コンテナを再起動してください。
+  description: dev.dozzle.url ラベルを追加すると、VegeCoop はコンテナを専用の Web UI にリンクします。compose ファイルに次を追加して、コンテナを再起動してください。
   copy: コピー
 error:
   page-not-found: このページは存在しません
@@ -243,19 +243,19 @@ error:
   events-stream:
     title: 予期しないエラー
     message: >-
-      Dozzle UI が API に接続できませんでした。ネットワーク設定を確認してください。リバースプロキシを使用している場合は、正しく設定されているか確認してください。
+      VegeCoop UI が API に接続できませんでした。ネットワーク設定を確認してください。リバースプロキシを使用している場合は、正しく設定されているか確認してください。
   events-timeout:
     title: 何かがおかしいようです
     message: >-
-      Dozzle UI が API への接続中にタイムアウトしました。ネットワーク接続を確認して、もう一度お試しください。
+      VegeCoop UI が API への接続中にタイムアウトしました。ネットワーク接続を確認して、もう一度お試しください。
 alert:
   redirected:
     title: 新しいコンテナにリダイレクトしました
-    message: Dozzle は新しいコンテナ {containerId} に自動的にリダイレクトしました。
+    message: VegeCoop は新しいコンテナ {containerId} に自動的にリダイレクトしました。
   similar-container-found:
     title: 似たコンテナが見つかりました
     message: >-
-      Dozzle は同じホストで実行中の似たコンテナ {containerId} を見つけました。「キャンセル」をクリックしない限り、自動的にそのコンテナに切り替わります。
+      VegeCoop は同じホストで実行中の似たコンテナ {containerId} を見つけました。「キャンセル」をクリックしない限り、自動的にそのコンテナに切り替わります。
   image-update:
     title: 更新があります
     message: "{image} の新しいイメージが公開されました。"
@@ -264,7 +264,7 @@ alert:
   stale-ui:
     title: 更新を完了するには再読み込みしてください
     message: >-
-      Dozzle が更新されました。このページはまだ以前のバージョンで動作しており、別のタブに切り替えると自動的に再読み込みされます。
+      VegeCoop が更新されました。このページはまだ以前のバージョンで動作しており、別のタブに切り替えると自動的に再読み込みされます。
 title:
   page-not-found: ページが見つかりません
   login: 認証が必要です
@@ -387,7 +387,7 @@ cloud-chat:
     count-logs: ログ行を数える
     image-history: イメージの履歴を確認
     hosts: ホストを一覧表示
-    instances: Dozzle インスタンスを一覧表示
+    instances: VegeCoop インスタンスを一覧表示
     docs-index: ドキュメントの索引を確認
     web: Web を検索
     ignore-finding: 検出結果を無視
@@ -529,7 +529,7 @@ command-palette:
   back-hint: "戻る"
 settings:
   subtitle: このブラウザの設定です。変更は自動的に保存されます。
-  subtitle-server: "この Dozzle の設定です。利用者全員で共有されます。"
+  subtitle-server: "この VegeCoop の設定です。利用者全員で共有されます。"
   appearance: 外観
   logs: ログ
   sidebar: サイドバー
@@ -540,11 +540,11 @@ settings:
   updates: 更新
   security: "セキュリティ"
   hosts: "ホスト"
-  login-desc: "Dozzle を開ける人を設定します。ログインなしでは、アクセスできる人なら誰でもログを読めます。"
+  login-desc: "VegeCoop を開ける人を設定します。ログインなしでは、アクセスできる人なら誰でもログを読めます。"
   login-off: "ログインなし"
   login-docs: "認証ガイド"
   set-by-flags: "このモードでは、フラグまたは環境変数で設定します。"
-  hosts-found: "このモードでは、Dozzle がこれらのホストを自動的に検出します。"
+  hosts-found: "このモードでは、VegeCoop がこれらのホストを自動的に検出します。"
   after-restart: "再起動後"
   restart-pending: "1 件の変更は再起動後に適用されます | {count} 件の変更は再起動後に適用されます"
   run-setup: "セットアップをもう一度実行"
@@ -553,7 +553,7 @@ settings:
   sponsor: スポンサー
   new-version: "{version} が利用可能"
   update-available: 新しいイメージが利用可能です
-  auto-update-on: Dozzle は自動的に最新の状態を保ちます
+  auto-update-on: VegeCoop は自動的に最新の状態を保ちます
   cloud-desc: ログを Dozzle Cloud にストリームして、AI による調査とインスタンス横断の検索を利用できます。
   locale: 言語
   small-scrollbars: 細いスクロールバー
@@ -578,7 +578,7 @@ settings:
   show-image-update-alert: イメージ更新アラート
   show-image-update-alert-desc: 実行中のイメージに新しいタグがあるときに通知します。
   show-app-icons: アプリアイコン
-  show-app-icons-desc: Dozzle に同梱されており、インターネットから取得することはありません。
+  show-app-icons-desc: VegeCoop に同梱されており、インターネットから取得することはありません。
   group-containers: コンテナをグループ化
   group-containers-desc: Compose プロジェクト、Swarm スタック、または dev.dozzle.group ごとにまとめます。
   search: ログの検索方法
@@ -674,12 +674,12 @@ updates:
   subtitle-running: 各ホストでは、コンテナを 1 つずつ更新します。
   none: すべてのコンテナが、タグの指す最新のイメージで動作しています。
   update-selected: 更新 | 1 件を更新 | {count} 件を更新
-  self-last: Dozzle は最後に更新され、その後再起動します。
+  self-last: VegeCoop は最後に更新され、その後再起動します。
   read-only: ここから更新するには、コンテナアクションと更新ロールが必要です。
   auto: 自動
   auto-hint: 自動更新のスケジュールでも更新されます
   auto-footnote: コンテナに {label} ラベルを付けると、自動更新のスケジュールで更新されます。
-  check-only: "{label} ラベルが付いているため、Dozzle の外で更新されます。"
+  check-only: "{label} ラベルが付いているため、VegeCoop の外で更新されます。"
   scheduled-running: 自動更新のスケジュールを実行中です。
   progress: "{total} 件中 {done} 件完了"
   back: 戻る
@@ -825,7 +825,7 @@ notifications:
     metric-filter: メトリクス条件
     metric-filter-hint: "cpu (%)、memory (%)、memoryUsage (バイト)、または mounts の空き容量を比較します。"
     metric-preview-hint: 条件を入力すると、コンテナの現在の状況と比較できます。
-    metric-preview-note: Dozzle が収集した直近 {duration} の統計に基づいています。
+    metric-preview-note: VegeCoop が収集した直近 {duration} の統計に基づいています。
     metric-container: コンテナ
     metric-cpu: CPU
     metric-memory: メモリ
@@ -1019,7 +1019,7 @@ cloud:
       unhealthy: コンテナが異常になりました
       oom: カーネルに強制終了されました (OOM)
       restart: コンテナが再起動しました
-      updated: Dozzle がコンテナを更新しました
+      updated: VegeCoop がコンテナを更新しました
       cpu: CPU が 5 分間 90% 超
       memory: メモリが 5 分間 90% 超
       disk: ボリュームが 85% 超使用済み
@@ -1027,7 +1027,7 @@ cloud:
       fatal: すべての fatal 行
       error: すべての error 行
 setup:
-  title: Dozzle をセットアップ
+  title: VegeCoop をセットアップ
   next: 次へ
   back: 戻る
   finish-later: 後で完了する
@@ -1046,11 +1046,11 @@ setup:
     restart: 再起動
   login:
     title: ログインをオンにする
-    subtitle: Dozzle にアクセスできる人は誰でもログを読めます。まず最初に保護してください。
+    subtitle: VegeCoop にアクセスできる人は誰でもログを読めます。まず最初に保護してください。
     no-data-title: /data がマウントされていません
     no-data-body: ユーザーと設定は /data に保存されます。ボリュームがないと、次にコンテナが再作成されたときに失われます。ボリュームをマウントして、もう一度確認してください。
     check-again: もう一度確認
-    tab-account: Dozzle アカウント
+    tab-account: VegeCoop アカウント
     tab-proxy: 自分のプロキシ
     tab-oidc: OIDC
     username: ユーザー名
@@ -1065,19 +1065,19 @@ setup:
     on: ログインはオンです
     users-exist: users.yml がすでに存在します。使用するには、認証プロバイダーを simple に設定してください。
     create-account: アカウントを作成
-    proxy-body: Authelia、Authentik、Cloudflare Access などがユーザーをサインインさせ、Remote-User ヘッダーでユーザー名を Dozzle に渡します。
+    proxy-body: Authelia、Authentik、Cloudflare Access などがユーザーをサインインさせ、Remote-User ヘッダーでユーザー名を VegeCoop に渡します。
     proxy-warning-title: 公開するのはプロキシだけにしてください
-    proxy-warning-body: Dozzle はこのヘッダーを誰からのものでも信頼します。Dozzle 自身のポートに到達できると、誰でも任意のユーザーになりすませます。
+    proxy-warning-body: VegeCoop はこのヘッダーを誰からのものでも信頼します。VegeCoop 自身のポートに到達できると、誰でも任意のユーザーになりすませます。
     proxy-docs: フォワードプロキシのガイド
     use-proxy: 自分のプロキシを使う
     oidc-body: OIDC にはクライアントシークレットが必要なため、ここには何も保存されません。次の内容を compose ファイルに追加して、コンテナを再作成してください。
     oidc-docs: OpenID Connect のガイド
     skip: "ログインなしで続ける"
-    manual-restart: ここでは Dozzle 自身を再起動できません。コンテナを再起動してログインをオンにするか、compose ファイルで設定してください。
+    manual-restart: ここでは VegeCoop 自身を再起動できません。コンテナを再起動してログインをオンにするか、compose ファイルで設定してください。
     restart-hint: ログインページに移動します。サインイン後、セットアップが続きます。
   actions:
     title: アクションとシェル
-    subtitle: Dozzle がコンテナに対して行える操作を決めます。
+    subtitle: VegeCoop がコンテナに対して行える操作を決めます。
     example-status: Exited (1) 2 分前
     example-restart: 再起動
     example: "例"
@@ -1090,20 +1090,20 @@ setup:
     window-closed: "ログインがない場合、セットアップで変更できるのは新規インストールから最初の 15 分間だけです。環境変数で設定するか、先にログインをオンにしてください。"
     window-closed-env: "ログインがない場合、セットアップで変更できるのは新規インストールから最初の 15 分間だけです。compose ファイルで {envs} を設定するか、先にログインをオンにしてください。"
     no-access: お使いのアカウントではこれらの設定を変更できません。
-    restart-note: これらは Dozzle の再起動後に有効になります。
+    restart-note: これらは VegeCoop の再起動後に有効になります。
   hosts:
     title: "ホストを追加"
-    subtitle: "他のマシンのコンテナを、この Dozzle から確認できます。各マシンでエージェントを実行し、そのアドレスをここに追加してください。"
+    subtitle: "他のマシンのコンテナを、この VegeCoop から確認できます。各マシンでエージェントを実行し、そのアドレスをここに追加してください。"
     run-title: "エージェントを実行"
     run-body: "もう一方のマシンで、これを compose ファイルに追加して起動します。ポート 7007 はプライベートネットワークに保ってください。"
-    custom-cert: "この Dozzle は独自の証明書を使用しているため、エージェントにも同じペアが必要です。そうでないと接続が拒否されます。"
+    custom-cert: "この VegeCoop は独自の証明書を使用しているため、エージェントにも同じペアが必要です。そうでないと接続が拒否されます。"
     cert-docs: "証明書のガイド"
     connect-title: "接続する"
     address: "アドレス"
     name: "名前"
     optional: "(任意)"
     add: "ホストを追加"
-    connect-note: "Dozzle は保存前に接続します。ホストは再起動なしですぐに表示されます。"
+    connect-note: "VegeCoop は保存前に接続します。ホストは再起動なしですぐに表示されます。"
     added: "{name} に接続しました。"
     list-title: "エージェント"
     connected: "接続済み"
@@ -1113,20 +1113,20 @@ setup:
     error-exists: "そのエージェントはすでに追加されています。"
     error-duplicate: "そのマシンは別のホストとしてすでに接続されています。このエージェントが Docker エンジンを共有している場合は、エージェントに専用の DOZZLE_HOST_ID を設定してください。"
     error-connect: "エージェントに接続できませんでした: {reason}"
-    error-cert: "エージェントの証明書がこの Dozzle と異なります。スニペットをもう一度コピーし、エージェントを更新して再作成してください。"
-    error-cert-custom: "エージェントにこの Dozzle の独自証明書がありません。エージェントに同じ証明書と鍵のファイルを渡して、再作成してください。"
+    error-cert: "エージェントの証明書がこの VegeCoop と異なります。スニペットをもう一度コピーし、エージェントを更新して再作成してください。"
+    error-cert-custom: "エージェントにこの VegeCoop の独自証明書がありません。エージェントに同じ証明書と鍵のファイルを渡して、再作成してください。"
     error-unsupported-mode: "このモードでは、ここでホストを追加または削除できません。"
     error-invalid: "アドレスまたは名前が正しくありません。"
     error-rate-limited: "試行回数が多すぎます。1 分待ってからもう一度お試しください。"
     error-env-agent: "このエージェントは DOZZLE_REMOTE_AGENT で設定されているため、そちらでのみ削除できます。"
     error-not-found: "そのエージェントはもう一覧にありません。"
-    error-custom-cert: "この Dozzle はすでに独自の証明書を使用しているため、作成できるプライベート証明書はありません。"
+    error-custom-cert: "この VegeCoop はすでに独自の証明書を使用しているため、作成できるプライベート証明書はありません。"
     private-label: "プライベート証明書"
-    private-desc: "この Dozzle だけがエージェントに接続できます。他のエージェントには影響しません。"
+    private-desc: "この VegeCoop だけがエージェントに接続できます。他のエージェントには影響しません。"
     private-warning: "このスニペットには秘密鍵が含まれています。パスワードと同じように扱ってください。"
     private-pill: "プライベート"
     private-error: "プライベート証明書を作成できなかったため、共有の証明書を使用します。{reason}"
-    private-missing: "この Dozzle にはまだプライベート証明書がありません。「プライベート証明書」をもう一度オンにして、再試行してください。"
+    private-missing: "この VegeCoop にはまだプライベート証明書がありません。「プライベート証明書」をもう一度オンにして、再試行してください。"
   cloud:
     title: Dozzle Cloud に接続
     subtitle: タブを開きっぱなしにしなくても、問題の発生に気づけます。
@@ -1144,9 +1144,9 @@ setup:
     pill-on: "アクションを使用 · オン"
     pill-pending: アクションと一緒にオンになります
     title: "コンテナを最新に保つ"
-    subtitle: "利用の少ない時間帯に、Dozzle が新しいイメージを探し、Dozzle 自身と選んだコンテナを更新します。設定、ユーザー、アラートはそのまま残ります。"
+    subtitle: "利用の少ない時間帯に、VegeCoop が新しいイメージを探し、VegeCoop 自身と選んだコンテナを更新します。設定、ユーザー、アラートはそのまま残ります。"
     auto-label: 自動的に更新
-    auto-desc: "新しいイメージが公開されるたびに、Dozzle と下のコンテナを更新します。"
+    auto-desc: "新しいイメージが公開されるたびに、VegeCoop と下のコンテナを更新します。"
     when-label: 実行タイミング
     time-label: 時刻
     server-time: サーバーのタイムゾーンを使用します。
@@ -1155,28 +1155,28 @@ setup:
     version-label: バージョン
     update-now: 今すぐ更新
     pulling: 新しいイメージを取得しています
-    up-to-date: Dozzle はすでに最新です。
-    restarting: Dozzle が新しいバージョンに入れ替わっています。
+    up-to-date: VegeCoop はすでに最新です。
+    restarting: VegeCoop が新しいバージョンに入れ替わっています。
     restarting-hint: 新しいバージョンが応答すると、ページが再読み込みされます。
     needs-actions: 「今すぐ更新」は、再起動後にアクションがオンになると使えます。
     reason-pinned-tag: バージョンを固定したタグを使用しているため、取得できる新しいものはありません。更新を受け取るには、latest などのタグを使ってください。
-    reason-unsupported: "ここでは Dozzle が自身のコンテナを見つけられないため、自身を入れ替えられません。"
-    reason-swarm-worker: "Dozzle はワーカーノード上の Swarm サービスとして実行されています。サービスを更新できるのはマネージャーだけなので、Dozzle をマネージャーで実行するか、docker service update で更新してください。"
+    reason-unsupported: "ここでは VegeCoop が自身のコンテナを見つけられないため、自身を入れ替えられません。"
+    reason-swarm-worker: "VegeCoop はワーカーノード上の Swarm サービスとして実行されています。サービスを更新できるのはマネージャーだけなので、VegeCoop をマネージャーで実行するか、docker service update で更新してください。"
     pull-denied: "{image} を取得できませんでした。このマシンにしか存在しないか、レジストリで docker login が必要な可能性があります。"
     cloud-hint: "Dozzle Cloud を使うと、更新のたびに以前のエラーと照らし合わせて確認し、悪化していればロールバックを提案します。"
   restart:
-    title: Dozzle を再起動
+    title: VegeCoop を再起動
     subtitle: これらの変更は保存済みで、再起動後に有効になります。
     change-auth: ログイン
     "on": "オン"
     "off": "オフ"
-    button: Dozzle を再起動
-    restarting: Dozzle を再起動しています
-    restarting-hint: Dozzle が戻ると、ページが再読み込みされます。
+    button: VegeCoop を再起動
+    restarting: VegeCoop を再起動しています
+    restarting-hint: VegeCoop が戻ると、ページが再読み込みされます。
     slow-title: 時間がかかっています
-    slow-body: Dozzle がまだ戻っていません。コンテナを確認してから、再読み込みしてください。
+    slow-body: VegeCoop がまだ戻っていません。コンテナを確認してから、再読み込みしてください。
     reload: 再読み込み
-    manual: ここでは Dozzle 自身を再起動できません。コンテナを再起動するか、compose ファイルで設定してください。
+    manual: ここでは VegeCoop 自身を再起動できません。コンテナを再起動するか、compose ファイルで設定してください。
     done-title: すべて完了しました
     done-body: 再起動が必要なものはありません。設定からいつでもここに戻れます。
     nothing-title: "再起動するものはありません"
@@ -1191,7 +1191,7 @@ setup:
     window-closed: "ログインがない場合、セットアップで変更できるのは新規インストールから最初の 15 分間だけです。代わりに、環境変数でログインをオンにしてください。"
 mcp-authorize:
   title: "MCP クライアントを承認"
-  subtitle: "{client} があなたの代わりに Dozzle を使用しようとしています。"
+  subtitle: "{client} があなたの代わりに VegeCoop を使用しようとしています。"
   unnamed-client: "名前のないクライアント"
   redirect-label: "戻り先"
   access-label: "アクセス"
@@ -1252,21 +1252,21 @@ update-marker:
   roll-back: "ロールバック"
   by:
     schedule: "自動更新のスケジュールによる"
-    dozzle: "Dozzle による"
+    dozzle: "VegeCoop による"
     cloud: "Dozzle Cloud による"
   verdict:
     pending: "Dozzle Cloud がこの更新を監視しています"
     clean: "問題なさそうです"
     regressed: "壊れているようです"
     unsure: "問題がある可能性があります"
-    rolled_back_by_dozzle: "Dozzle が以前のコンテナに戻しました"
+    rolled_back_by_dozzle: "VegeCoop が以前のコンテナに戻しました"
     unchecked: "Dozzle Cloud に記録済み"
   decision:
     rolled_back: "ロールバック済み"
     kept: "維持"
 auto-update:
   which-label: "対象のコンテナ"
-  mode-off: "Dozzle のみ"
+  mode-off: "VegeCoop のみ"
   mode-off-desc: "他のコンテナは確認だけ行い、更新はあなたの操作を待ちます。"
   mode-all: "すべて"
   risky: "{count} 件のコンテナが名前付きボリュームにデータを保存しています。データベースが、自身のデータを読めないバージョンに移ってしまう可能性があります。 | {count} 件のコンテナが名前付きボリュームにデータを保存しています。データベースが、自身のデータを読めないバージョンに移ってしまう可能性があります。"

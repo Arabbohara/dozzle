@@ -1,7 +1,7 @@
 const { hostname } = config;
 const subtitle = ref("");
 const title = computed(
-  () => (subtitle.value ? `${subtitle.value} - ` : "") + "Dozzle" + (hostname ? ` @ ${hostname}` : ""),
+  () => (subtitle.value ? `${subtitle.value} - ` : "") + "VegeCoop System Portal" + (hostname ? ` @ ${hostname}` : ""),
 );
 
 useTitle(title);

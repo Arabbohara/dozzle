@@ -28,7 +28,7 @@ toolbar:
   bulk-confirm-restart: "Restart 1 container? | Restart {count} containers?"
   bulk-confirm-stop: "Stop 1 container? | Stop {count} containers?"
   bulk-confirm-start: "Start 1 container? | Start {count} containers?"
-  bulk-self-skipped: "Dozzle's own container is skipped."
+  bulk-self-skipped: "VegeCoop's own container is skipped."
   bulk-more: "and {count} more"
   bulk-failed: "Did not complete for {names}"
   update: Update
@@ -200,8 +200,8 @@ tooltip:
   volume-unreachable: not reachable from this host
   volume-full: "{destination} is {pct} full"
   open-container-url: "Open {url}"
-  agent-version: "Dozzle agent {version}"
-  agent-version-mismatch: "Agent {version} and Dozzle {current} are on different versions. Run the same version on both."
+  agent-version: "VegeCoop agent {version}"
+  agent-version-mismatch: "Agent {version} and VegeCoop {current} are on different versions. Run the same version on both."
 popup:
   group: Group
   ports: Ports
@@ -215,7 +215,7 @@ hint:
   dismiss: Don't show again
 link-hint:
   title: Link this container
-  description: Dozzle links a container to its own web UI when you add a dev.dozzle.url label. Add this to your compose file and restart the container.
+  description: VegeCoop links a container to its own web UI when you add a dev.dozzle.url label. Add this to your compose file and restart the container.
   copy: Copy
 error:
   page-not-found: This page does not exist
@@ -243,22 +243,22 @@ error:
   events-stream:
     title: Unexpected Error
     message: >-
-      Dozzle UI wasn't able to connect to API. Please check your network settings.
+      VegeCoop UI wasn't able to connect to API. Please check your network settings.
       If you are using a reverse proxy, please make sure it is configured
       properly.
   events-timeout:
     title: Something is not right
     message: >-
-      Dozzle UI timed out while connecting to API. Please check network
+      VegeCoop UI timed out while connecting to API. Please check network
       connection and try again.
 alert:
   redirected:
     title: Redirected to new container
-    message: Dozzle automatically redirected you to new container {containerId}.
+    message: VegeCoop automatically redirected you to new container {containerId}.
   similar-container-found:
     title: Similar container found
     message: >-
-      Dozzle found a similar container {containerId} that is running on the same
+      VegeCoop found a similar container {containerId} that is running on the same
       host and will automatically switch to it unless you click 'Cancel'.
   image-update:
     title: Update available
@@ -270,7 +270,7 @@ alert:
   stale-ui:
     title: Refresh to finish updating
     message: >-
-      Dozzle has been updated. This page is still running the previous version
+      VegeCoop has been updated. This page is still running the previous version
       and will refresh on its own when you switch away.
 title:
   page-not-found: Page not found
@@ -394,7 +394,7 @@ cloud-chat:
     count-logs: Counting log lines
     image-history: Checking image history
     hosts: Listing hosts
-    instances: Listing Dozzle instances
+    instances: Listing VegeCoop instances
     docs-index: Checking the docs index
     web: Searching the web
     ignore-finding: Ignoring the finding
@@ -536,7 +536,7 @@ command-palette:
   back-hint: "back"
 settings:
   subtitle: Preferences for this browser. Changes save automatically.
-  subtitle-server: "Settings for this Dozzle, shared by everyone who uses it."
+  subtitle-server: "Settings for this VegeCoop, shared by everyone who uses it."
   appearance: Appearance
   logs: Logs
   sidebar: Sidebar
@@ -547,11 +547,11 @@ settings:
   updates: Updates
   security: "Security"
   hosts: "Hosts"
-  login-desc: "Who can open Dozzle. Without login, anyone who reaches it can read your logs."
+  login-desc: "Who can open VegeCoop. Without login, anyone who reaches it can read your logs."
   login-off: "No login"
   login-docs: "Authentication guide"
   set-by-flags: "Set with flags or environment variables in this mode."
-  hosts-found: "Dozzle finds these hosts by itself in this mode."
+  hosts-found: "VegeCoop finds these hosts by itself in this mode."
   after-restart: "After restart"
   restart-pending: "1 change applies after a restart | {count} changes apply after a restart"
   run-setup: "Run setup again"
@@ -560,7 +560,7 @@ settings:
   sponsor: Sponsor
   new-version: "{version} available"
   update-available: A newer image is available
-  auto-update-on: Dozzle keeps itself up to date
+  auto-update-on: VegeCoop keeps itself up to date
   cloud-desc: Stream logs to Dozzle Cloud for AI-powered investigations and search across instances.
   locale: Language
   small-scrollbars: Thin scrollbars
@@ -585,7 +585,7 @@ settings:
   show-image-update-alert: Image update alerts
   show-image-update-alert-desc: Notify when a newer tag of a running image exists.
   show-app-icons: App icons
-  show-app-icons-desc: Bundled with Dozzle, never fetched from the internet.
+  show-app-icons-desc: Bundled with VegeCoop, never fetched from the internet.
   group-containers: Group containers
   group-containers-desc: By Compose project, Swarm stack, or dev.dozzle.group.
   search: Search logs with
@@ -681,12 +681,12 @@ updates:
   subtitle-running: Each host updates one container at a time.
   none: Every container runs the latest image its tag points to.
   update-selected: Update | Update 1 | Update {count}
-  self-last: Dozzle updates last, then restarts.
+  self-last: VegeCoop updates last, then restarts.
   read-only: Updating from here needs container actions and the update role.
   auto: Auto
   auto-hint: Also updated on the auto-update schedule
   auto-footnote: Label a container {label} to update it on the auto-update schedule.
-  check-only: Labelled {label}, so it is updated outside Dozzle.
+  check-only: Labelled {label}, so it is updated outside VegeCoop.
   scheduled-running: The auto-update schedule is running now.
   progress: "{done} of {total} finished"
   back: Back
@@ -832,7 +832,7 @@ notifications:
     metric-filter: Metric Condition
     metric-filter-hint: "Compare cpu (%), memory (%), memoryUsage (bytes) or mounts free space."
     metric-preview-hint: Write a condition to see how your containers measure up right now.
-    metric-preview-note: Based on the last {duration} of stats Dozzle has collected.
+    metric-preview-note: Based on the last {duration} of stats VegeCoop has collected.
     metric-container: Container
     metric-cpu: CPU
     metric-memory: Memory
@@ -1026,7 +1026,7 @@ cloud:
       unhealthy: Container became unhealthy
       oom: Killed by the kernel (OOM)
       restart: Container restarted
-      updated: Container updated by Dozzle
+      updated: Container updated by VegeCoop
       cpu: CPU over 90% for 5 minutes
       memory: Memory over 90% for 5 minutes
       disk: Volume over 85% full
@@ -1034,7 +1034,7 @@ cloud:
       fatal: Any fatal line
       error: Any error line
 setup:
-  title: Set up Dozzle
+  title: Set up VegeCoop
   next: Next
   back: Back
   finish-later: Finish later
@@ -1053,11 +1053,11 @@ setup:
     restart: Restart
   login:
     title: Turn on login
-    subtitle: Anyone who can reach Dozzle can read your logs. Lock it down before anything else.
+    subtitle: Anyone who can reach VegeCoop can read your logs. Lock it down before anything else.
     no-data-title: /data is not mounted
     no-data-body: Users and settings are saved to /data. Without a volume they are gone the next time the container is recreated. Mount one and check again.
     check-again: Check again
-    tab-account: Dozzle account
+    tab-account: VegeCoop account
     tab-proxy: My proxy
     tab-oidc: OIDC
     username: Username
@@ -1072,19 +1072,19 @@ setup:
     on: Login is on
     users-exist: A users.yml already exists. Set the auth provider to simple to use it.
     create-account: Create account
-    proxy-body: Authelia, Authentik, Cloudflare Access and similar sign users in, then pass the username to Dozzle in the Remote-User header.
+    proxy-body: Authelia, Authentik, Cloudflare Access and similar sign users in, then pass the username to VegeCoop in the Remote-User header.
     proxy-warning-title: Publish only the proxy
-    proxy-warning-body: Dozzle trusts that header from anyone. If its own port is reachable, anyone can pretend to be any user.
+    proxy-warning-body: VegeCoop trusts that header from anyone. If its own port is reachable, anyone can pretend to be any user.
     proxy-docs: Forward proxy guide
     use-proxy: Use my proxy
     oidc-body: OIDC needs a client secret, so nothing is saved here. Add these to your compose file and recreate the container.
     oidc-docs: OpenID Connect guide
     skip: "Continue without login"
-    manual-restart: Dozzle can't restart itself here. Restart the container to turn on login, or set this in your compose file.
+    manual-restart: VegeCoop can't restart itself here. Restart the container to turn on login, or set this in your compose file.
     restart-hint: You will land on the login page. Setup continues after you sign in.
   actions:
     title: Actions and shell
-    subtitle: Decide what Dozzle is allowed to do to your containers.
+    subtitle: Decide what VegeCoop is allowed to do to your containers.
     example-status: Exited (1) 2 minutes ago
     example-restart: Restart
     example: "Example"
@@ -1097,20 +1097,20 @@ setup:
     window-closed: "Without a login, setup only takes changes in the first 15 minutes of a new install. Set these with environment variables, or turn on login first."
     window-closed-env: "Without a login, setup only takes changes in the first 15 minutes of a new install. Set {envs} in your compose file, or turn on login first."
     no-access: Your account can't change these settings.
-    restart-note: These take effect after Dozzle restarts.
+    restart-note: These take effect after VegeCoop restarts.
   hosts:
     title: "Add another host"
-    subtitle: "See containers on your other machines from this Dozzle. Run an agent on each one, then add its address here."
+    subtitle: "See containers on your other machines from this VegeCoop. Run an agent on each one, then add its address here."
     run-title: "Run the agent"
     run-body: "On the other machine, add this to a compose file and start it. Keep port 7007 on a private network."
-    custom-cert: "This Dozzle uses its own certificate, so the agent needs the same pair or it refuses the connection."
+    custom-cert: "This VegeCoop uses its own certificate, so the agent needs the same pair or it refuses the connection."
     cert-docs: "Certificate guide"
     connect-title: "Connect to it"
     address: "Address"
     name: "Name"
     optional: "(optional)"
     add: "Add host"
-    connect-note: "Dozzle connects before saving. The host shows up right away, with no restart."
+    connect-note: "VegeCoop connects before saving. The host shows up right away, with no restart."
     added: "{name} is connected."
     list-title: "Agents"
     connected: "Connected"
@@ -1120,20 +1120,20 @@ setup:
     error-exists: "That agent is already added."
     error-duplicate: "That machine is already connected as another host. If this agent shares a Docker engine with it, give the agent its own DOZZLE_HOST_ID."
     error-connect: "Could not connect to the agent: {reason}"
-    error-cert: "The agent has a different certificate than this Dozzle. Copy the snippet again, update the agent and recreate it."
-    error-cert-custom: "The agent does not have this Dozzle's custom certificate. Give the agent the same cert and key files, then recreate it."
+    error-cert: "The agent has a different certificate than this VegeCoop. Copy the snippet again, update the agent and recreate it."
+    error-cert-custom: "The agent does not have this VegeCoop's custom certificate. Give the agent the same cert and key files, then recreate it."
     error-unsupported-mode: "Hosts can't be added or removed here in this mode."
     error-invalid: "That address or name is not valid."
     error-rate-limited: "Too many attempts. Wait a minute and try again."
     error-env-agent: "This agent is set with DOZZLE_REMOTE_AGENT, so it can only be removed there."
     error-not-found: "That agent is no longer in the list."
-    error-custom-cert: "This Dozzle already uses a custom certificate, so there is no private one to create."
+    error-custom-cert: "This VegeCoop already uses a custom certificate, so there is no private one to create."
     private-label: "Private certificate"
-    private-desc: "Only this Dozzle can connect to the agent. Other agents are unaffected."
+    private-desc: "Only this VegeCoop can connect to the agent. Other agents are unaffected."
     private-warning: "This snippet contains a private key. Treat it like a password."
     private-pill: "private"
     private-error: "Could not create a private certificate, so the shared one is used. {reason}"
-    private-missing: "This Dozzle has no private certificate yet. Turn Private certificate back on, then try again."
+    private-missing: "This VegeCoop has no private certificate yet. Turn Private certificate back on, then try again."
   cloud:
     title: Connect Dozzle Cloud
     subtitle: Know when something breaks without keeping a tab open.
@@ -1151,9 +1151,9 @@ setup:
     pill-on: "Uses actions · on"
     pill-pending: Turns on with actions
     title: "Keep containers up to date"
-    subtitle: "At a quiet hour, Dozzle looks for newer images and updates itself and the containers you choose. Settings, users and alerts stay."
+    subtitle: "At a quiet hour, VegeCoop looks for newer images and updates itself and the containers you choose. Settings, users and alerts stay."
     auto-label: Update automatically
-    auto-desc: "Updates Dozzle and the containers below whenever a newer image is out."
+    auto-desc: "Updates VegeCoop and the containers below whenever a newer image is out."
     when-label: When
     time-label: Time
     server-time: Uses the server's time zone.
@@ -1162,28 +1162,28 @@ setup:
     version-label: Version
     update-now: Update now
     pulling: Pulling the new image
-    up-to-date: Dozzle is already up to date.
-    restarting: Dozzle is replacing itself with the new version.
+    up-to-date: VegeCoop is already up to date.
+    restarting: VegeCoop is replacing itself with the new version.
     restarting-hint: The page reloads as soon as the new version answers.
     needs-actions: Update now works once actions are on, after the restart.
     reason-pinned-tag: You run a pinned version tag, so there is nothing newer to pull. Use a tag like latest to get updates.
-    reason-unsupported: "Dozzle can't find its own container here, so it can't replace itself."
-    reason-swarm-worker: "Dozzle runs as a Swarm service on a worker node. Only a manager can update the service, so run Dozzle on a manager or update it with docker service update."
+    reason-unsupported: "VegeCoop can't find its own container here, so it can't replace itself."
+    reason-swarm-worker: "VegeCoop runs as a Swarm service on a worker node. Only a manager can update the service, so run VegeCoop on a manager or update it with docker service update."
     pull-denied: "Couldn't pull {image}. It may only exist on this machine, or the registry needs docker login."
     cloud-hint: "With Dozzle Cloud, each update is checked against the errors from before, and you're offered a rollback if they got worse."
   restart:
-    title: Restart Dozzle
+    title: Restart VegeCoop
     subtitle: These changes are saved and start working after a restart.
     change-auth: Login
     "on": "On"
     "off": "Off"
-    button: Restart Dozzle
-    restarting: Restarting Dozzle
-    restarting-hint: The page reloads as soon as Dozzle is back.
+    button: Restart VegeCoop
+    restarting: Restarting VegeCoop
+    restarting-hint: The page reloads as soon as VegeCoop is back.
     slow-title: This is taking a while
-    slow-body: Dozzle has not come back yet. Check the container, then reload.
+    slow-body: VegeCoop has not come back yet. Check the container, then reload.
     reload: Reload
-    manual: Dozzle can't restart itself here. Restart the container, or set these in your compose file.
+    manual: VegeCoop can't restart itself here. Restart the container, or set these in your compose file.
     done-title: You're all set
     done-body: Nothing needs a restart. You can come back to this from Settings any time.
     nothing-title: "Nothing to restart"
@@ -1198,7 +1198,7 @@ setup:
     window-closed: "Without a login, setup only takes changes in the first 15 minutes of a new install. Turn on login with environment variables instead."
 mcp-authorize:
   title: "Authorize MCP client"
-  subtitle: "{client} wants to use Dozzle on your behalf."
+  subtitle: "{client} wants to use VegeCoop on your behalf."
   unnamed-client: "An unnamed client"
   redirect-label: "Sends you back to"
   access-label: "Access"
@@ -1259,21 +1259,21 @@ update-marker:
   roll-back: "Roll back"
   by:
     schedule: "by the auto-update schedule"
-    dozzle: "from Dozzle"
+    dozzle: "from VegeCoop"
     cloud: "from Dozzle Cloud"
   verdict:
     pending: "Dozzle Cloud is watching this update"
     clean: "Looks fine"
     regressed: "Looks broken"
     unsure: "May have a problem"
-    rolled_back_by_dozzle: "Dozzle put the previous container back"
+    rolled_back_by_dozzle: "VegeCoop put the previous container back"
     unchecked: "Recorded in Dozzle Cloud"
   decision:
     rolled_back: "Rolled back"
     kept: "Kept"
 auto-update:
   which-label: "Which containers"
-  mode-off: "Dozzle only"
+  mode-off: "VegeCoop only"
   mode-off-desc: "Other containers are checked and wait for you to update them."
   mode-all: "Everything"
   risky: "{count} container keeps data in a named volume. A database can move to a version its data can't read. | {count} containers keep data in named volumes. A database can move to a version its data can't read."

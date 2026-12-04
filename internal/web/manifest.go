@@ -9,8 +9,8 @@ func (h *handler) manifest(w http.ResponseWriter, req *http.Request) {
 	base := basePrefix(h.config.Base)
 
 	manifest := map[string]any{
-		"name":       "Dozzle",
-		"short_name": "Dozzle",
+		"name":       "VegeCoop System Portal",
+		"short_name": "VegeCoop",
 		// An installed app is identified by its id, and an id that defaults to
 		// start_url means any later change to start_url installs a second app
 		// beside the first rather than updating it.

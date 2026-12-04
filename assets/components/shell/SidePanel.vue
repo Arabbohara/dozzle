@@ -3,7 +3,7 @@
     <!-- The wordmark used to run at text-4xl and ate the top of the sidebar. It is
          a brand mark, not a heading you read twice, so it gives the space back to
          the tree underneath. -->
-    <h1 class="shrink-0">
+    <h1 v-if="!embedded" class="shrink-0">
       <router-link :to="{ name: '/' }" class="flex w-full items-center gap-2 overflow-hidden">
         <BrandMark />
         <ProBadge />
@@ -14,7 +14,7 @@
       </small>
     </h1>
 
-    <div class="bg-base-content/10 h-px shrink-0"></div>
+    <div v-if="!embedded" class="bg-base-content/10 h-px shrink-0"></div>
 
     <SideMenu class="min-h-0 flex-1" />
 
@@ -33,6 +33,8 @@
 </template>
 
 <script lang="ts" setup>
+// Inside VegeCoop System Portal the portal shows the logo and account
+const embedded = window.self !== window.top;
 import { collapseNav } from "@/stores/settings";
 const { hostname } = config;
 </script>

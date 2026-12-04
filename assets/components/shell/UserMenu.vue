@@ -1,5 +1,5 @@
 <template>
-  <Dropdown :placement="placement" :trigger-class="triggerClass" data-testid="user-menu" v-if="config.user">
+  <Dropdown :placement="placement" :trigger-class="triggerClass" data-testid="user-menu" v-if="config.user && !embedded">
     <template #trigger>
       <template v-if="config.disableAvatars || !config.user.email">
         <material-symbols:person-outline v-if="outline" :class="iconClass" />
@@ -46,6 +46,8 @@
 </template>
 
 <script lang="ts" setup>
+// Inside VegeCoop System Portal the portal shows the logo and account
+const embedded = window.self !== window.top;
 const {
   placement = "bottom-end",
   iconClass = "size-6",

@@ -1,6 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
-  <!-- logo.svg redrawn on the 16px grid for the favicon: the ball tips merge into the
-       antennae and the eyes snap to whole pixels, where the full mark would blur. -->
-  <path fill="#FFB31A" fill-rule="evenodd" d="M3 6.5C3 5 5 4 8 4s5 1 5 2.5V12c0 1.2-1 2-2.4 2H5.4C4 14 3 13.2 3 12ZM4.5 8h3v3h-3ZM8.5 8h3v3h-3Z"/>
-  <path stroke="#FFB31A" stroke-width="1.6" stroke-linecap="round" d="M5.2 4.6 4.3 1.8M10.8 4.6l.9-2.8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>VegeCoop System Portal</title>
+  <defs>
+    <linearGradient id="vc-bg" x1="40" y1="24" x2="472" y2="488" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7CE8A4"/>
+      <stop offset="0.5" stop-color="#5CDD8B"/>
+      <stop offset="1" stop-color="#34C274"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="128" fill="url(#vc-bg)"/>
+  <path d="M112 400 L150 362" fill="none" stroke="#fff" stroke-width="28" stroke-linecap="round"/>
+  <path d="M140 372 C120 250 230 120 400 112 C392 282 262 392 140 372 Z" fill="#fff"/>
+  <path d="M160 352 L219.5 292.5 L198.3 235.9 L286.7 288.9 L269 243 L338 174"
+        fill="none" stroke="#34C274" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
