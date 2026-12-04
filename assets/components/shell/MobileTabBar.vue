@@ -65,6 +65,7 @@
         <span>{{ $t("title.notifications") }}</span>
       </router-link>
       <router-link
+        v-if="!embedded"
         :to="{ name: '/settings' }"
         class="tab-item"
         :class="{ active: active === 'settings' }"
@@ -92,6 +93,8 @@ defineEmits<{ search: [] }>();
 
 const route = useRoute();
 const browsing = ref(false);
+// Inside VegeCoop System Portal, settings are in the portal's 設定 page
+const embedded = window.self !== window.top;
 const compact = useCompactOnScroll();
 
 watch(

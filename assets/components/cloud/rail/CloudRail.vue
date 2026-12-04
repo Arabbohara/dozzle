@@ -66,6 +66,7 @@
         <mdi:bell-cog-outline class="icon-ring size-5" />
       </router-link>
       <router-link
+        v-if="!embedded"
         :to="{ name: '/settings' }"
         :title="$t('title.settings')"
         :aria-label="$t('title.settings')"
@@ -97,6 +98,8 @@
 import { RAIL_WIDTH } from "@/composable/cloud/cloudRail";
 
 // A btn-sm square is 2rem, and the column's gap-1 adds a quarter.
+// Inside VegeCoop System Portal, settings are in the portal's 設定 page (tab ログ)
+const embedded = window.self !== window.top;
 const STEP = 36;
 // The dropdowns on the strip (connect, what's new, the account) take the same
 // ghost square as every other icon here, not the header's filled circle.
