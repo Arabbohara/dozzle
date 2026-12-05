@@ -33,6 +33,8 @@ type Persister struct {
 // Load reads notification and cloud configs from disk and applies them to the
 // manager. Missing files are ignored; parse errors are logged and skipped.
 func (p *Persister) Load() {
+	seedPortalAlerts(p.NotificationPath)
+
 	if file, err := os.Open(p.NotificationPath); err == nil {
 		defer file.Close()
 		if err := p.Manager.LoadConfig(file); err != nil {

@@ -3,7 +3,21 @@
 </template>
 
 <script lang="ts" setup>
+import { useRoute } from "vue-router";
+import { useContainerStore } from "@/stores/container";
+
 const { theme } = useResolvedTheme();
+
+// Inside the VegeCoop portal: tell it which container is open, so it can link to that system's tickets
+if (window.self !== window.top) {
+  const route = useRoute();
+  const containers = useContainerStore();
+  watchEffect(() => {
+    const id = route.name === "/container/[id]" ? String(route.params.id) : null;
+    const name = id ? (containers.findContainerById(id)?.name ?? null) : null;
+    window.parent.postMessage({ vc: "showing", tool: "logs", key: name }, "*");
+  });
+}
 watchEffect(() => {
   if (smallerScrollbars.value) {
     document.documentElement.classList.add("has-custom-scrollbars");

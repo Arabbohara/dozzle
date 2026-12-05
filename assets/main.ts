@@ -1,6 +1,13 @@
 import "./main.css";
 import { createApp, App as VueApp } from "vue";
 import App from "./App.vue";
+import { lightTheme } from "@/stores/settings";
+
+// Inside the VegeCoop portal: use the portal's light/dark theme (?vc_theme=)
+const portalTheme = new URLSearchParams(location.search).get("vc_theme");
+if (portalTheme === "dark" || portalTheme === "light") {
+  lightTheme.value = portalTheme;
+}
 
 const app = createApp(App);
 // Specs live next to the modules they cover, and an eager glob would drag vitest into the entry chunk.
