@@ -57,8 +57,14 @@ async function loadLanguage(lang: string): Promise<Locale> {
   return setI18nLanguage(lang);
 }
 
+// Inside the VegeCoop portal: the portal user's language (?vc_lang=ja|en) wins over the saved setting
+const portalLang = ((l) => (l === "ja" || l === "en" ? l : ""))(
+  typeof location === "undefined" ? null : new URLSearchParams(location.search).get("vc_lang"),
+);
+
 const userLocale = computed(
   () =>
+    portalLang ||
     locale.value ||
     [navigator.language.toLowerCase(), navigator.language.toLowerCase().slice(0, 2)].find((l) =>
       availableLocales.includes(l),
